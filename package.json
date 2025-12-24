@@ -1,0 +1,27 @@
+{
+  "name": "session-auth-demo",
+  "version": "1.0.0",
+  "description": "session-auth-demo",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sanduniyash17/session-auth-demo.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/sanduniyash17/session-auth-demo/issues"
+  },
+  "homepage": "https://github.com/sanduniyash17/session-auth-demo#readme",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "express-session": "^1.18.2",
+    "mongoose": "^9.0.2"
+  }
+}
